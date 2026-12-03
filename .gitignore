@@ -1,0 +1,19 @@
+# build output
+*.obj
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+dist/
+build/
+
+# python
+__pycache__/
+*.pyc
+
+# local test junk
+_dev/
+*.ibm
+*.log
